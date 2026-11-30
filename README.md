@@ -36,6 +36,7 @@
 [![Verilog](https://img.shields.io/badge/Verilog-1075C2?logo=v&logoColor=white)](#)
 [![SystemVerilog](https://img.shields.io/badge/SystemVerilog-00A67E?logo=v&logoColor=white)](#)
 [![Chisel](https://img.shields.io/badge/Chisel-DC322F?logo=scala&logoColor=white)](#)
+[![Synopsys](https://img.shields.io/badge/Synopsys-6C2C91)](#)
 
 ###### Graphics
 
@@ -48,6 +49,7 @@
 
 [![LLVM](https://img.shields.io/badge/LLVM-262D3A?logo=llvm&logoColor=white)](#)
 [![MLIR](https://img.shields.io/badge/MLIR-4B8BBE?logo=llvm&logoColor=white)](#)
+[![CIRCT](https://img.shields.io/badge/CIRCT-6658A6?logo=llvm&logoColor=white)](#)
 
 ###### Machine Learning & AI Infra
 
