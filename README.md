@@ -25,6 +25,9 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
 [![Scala](https://img.shields.io/badge/Scala-%23DC322F.svg?logo=scala&logoColor=white)](#)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](#)
+[![GLSL](https://img.shields.io/badge/GLSL-5586A4?logo=opengl&logoColor=white)](#)
+[![Slang](https://img.shields.io/badge/Slang-583D91?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgMTcgOCA2bDUgMTFIM1ptMTItMTBoNm0tMy0zdjZtLTMgNWg2bS0zLTN2NiIvPjwvc3ZnPg%3D%3D)](#)
 [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
 [![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
 [![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff)](#)
@@ -36,14 +39,13 @@
 [![Verilog](https://img.shields.io/badge/Verilog-1075C2?logo=v&logoColor=white)](#)
 [![SystemVerilog](https://img.shields.io/badge/SystemVerilog-00A67E?logo=v&logoColor=white)](#)
 [![Chisel](https://img.shields.io/badge/Chisel-DC322F?logo=scala&logoColor=white)](#)
-[![Synopsys](https://img.shields.io/badge/Synopsys-6C2C91)](#)
+[![Synopsys Toolchain](https://img.shields.io/badge/Synopsys%20Toolchain-6C2C91?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgNGg2djZIM3ptMTIgMTBoNnY2aC02ek02IDEwdjdoOW0wLTEzaDZ2NmgtNnpNOSA3aDYiLz48L3N2Zz4%3D)](#)
 
 ###### Graphics
 
 [![OpenGL](https://img.shields.io/badge/OpenGl-5487A6?logo=OpenGl&logoColor=fff)](#)
 [![Vulkan](https://img.shields.io/badge/Vulkan-AE0F28?logo=Vulkan&logoColor=fff)](#)
-[![GLSL](https://img.shields.io/badge/GLSL-5586A4?logo=opengl&logoColor=white)](#)
-[![SPIR-V](https://img.shields.io/badge/SPIR--V-B83998?logoColor=white)](#)
+[![SPIR-V](https://img.shields.io/badge/SPIR--V-B83998?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTUgNGg0djZINXptMTEgMHY2TTcgMTR2Nm03LTZoNHY2aC00eiIvPjwvc3ZnPg%3D%3D)](#)
 
 ###### Compiler
 
